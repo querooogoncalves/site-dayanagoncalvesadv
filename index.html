@@ -1,0 +1,644 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dra. Dayana Gonçalves — Especialista em Leilões</title>
+<meta name="description" content="Especialista em leilões de imóveis. A Dra. Dayana Gonçalves oferece assessoria jurídica completa para uma arrematação segura, do edital à imissão na posse.">
+<meta name="keywords" content="leilão imóveis, advogada leilão, arrematação, São Paulo">
+<meta property="og:title" content="Dra. Dayana Gonçalves — Leilões de Imóveis">
+<meta property="og:description" content="Arrematou ou quer arrematar? Assessoria jurídica especializada em leilões.">
+<meta property="og:type" content="website">
+
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,900;1,400;1,600&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<script>
+  if(localStorage.getItem('theme') === 'light') {
+    document.documentElement.setAttribute('data-theme', 'light');
+  }
+</script>
+<style>
+  :root { 
+    --gold:#c9a84c; --gold-light:#e8cc7e; --gold-pale:#F5EDCF; 
+    --noir:#0a0a0a; --noir-2:#141414; --noir-3:#1E1E1E; 
+    --white:#FAF8F4; --cream:#F0EAD6; 
+    --text-mid:#999; --text-low:#555; 
+    --serif:'Playfair Display',serif; --serif2:'Cormorant Garamond',serif; --sans:'DM Sans',sans-serif; 
+    --bg-rgb: 10, 10, 10;
+    --text-rgb: 250, 248, 244;
+    --photo-grad: linear-gradient(145deg, #1c1810 0%, #0e0c09 100%);
+    --card-grad: linear-gradient(135deg, #1A150D, #0D0B07);
+  }
+  [data-theme="light"] {
+    --noir:#FAF8F4; --noir-2:#F2EFE9; --noir-3:#EAE6DE;
+    --white:#111111; --cream:#222222;
+    --text-mid:#666; --text-low:#888;
+    --bg-rgb: 250, 248, 244;
+    --text-rgb: 10, 10, 10;
+    --photo-grad: linear-gradient(145deg, #EAE6DE 0%, #DFD9CD 100%);
+    --card-grad: linear-gradient(135deg, #F9F7F1, #EAE6DE);
+  }
+
+  *,*::before,*::after { margin:0; padding:0; box-sizing:border-box; }
+  html { scroll-behavior:smooth; font-size:16px; }
+  body { background:var(--noir); color:var(--white); font-family:var(--sans); overflow-x:hidden; transition: background 0.4s ease, color 0.4s ease; }
+  body::before { content:''; position:fixed; inset:0; background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.03'/%3E%3C/svg%3E"); pointer-events:none; z-index:9000; opacity:0.4; }
+  
+  nav { position:fixed; top:0; left:0; right:0; z-index:1000; padding:24px 60px; display:flex; align-items:center; justify-content:space-between; background:linear-gradient(to bottom, rgba(var(--bg-rgb),0.95), transparent); transition:all 0.4s ease; }
+  nav.scrolled { background:rgba(var(--bg-rgb),0.97); padding:16px 60px; border-bottom:1px solid rgba(201,168,76,0.15); backdrop-filter:blur(16px); -webkit-backdrop-filter:blur(16px); }
+  .logo-img { height:75px; width:auto; display:block; object-fit:contain; position:relative; z-index:1001; }
+  
+  .nav-center { display:flex; align-items:center; gap:40px; }
+  .nav-links { display:flex; gap:32px; list-style:none; }
+  .nav-links a { color:var(--text-mid); text-decoration:none; font-family:var(--sans); font-size:0.78rem; letter-spacing:0.12em; text-transform:uppercase; transition:color 0.3s; }
+  .nav-links a:hover { color:var(--gold-light); }
+  
+  .nav-highlight-link { display:flex; align-items:center; gap:10px; background:rgba(201,168,76,0.06); border:1px solid rgba(201,168,76,0.3); padding:10px 20px; border-radius:100px; color:var(--gold); font-family:var(--sans); font-size:0.75rem; letter-spacing:0.1em; text-transform:uppercase; text-decoration:none; transition:all 0.35s ease; box-shadow:0 4px 15px rgba(0,0,0,0.1); }
+  .nav-highlight-link:hover { background:var(--gold); color:var(--noir); transform:translateY(-2px); box-shadow:0 8px 25px rgba(201,168,76,0.25); }
+  .live-dot { width:6px; height:6px; background:var(--gold); border-radius:50%; box-shadow:0 0 8px var(--gold); animation:pulse-gold 2s infinite; transition:all 0.3s; }
+  .nav-highlight-link:hover .live-dot { background:var(--noir); box-shadow:none; animation:none; }
+  
+  .nav-right { display:flex; align-items:center; gap:20px; }
+  .nav-cta { background:transparent; border:1px solid var(--gold); color:var(--gold); padding:10px 26px; font-family:var(--sans); font-size:0.75rem; letter-spacing:0.1em; text-transform:uppercase; text-decoration:none; transition:all 0.3s ease; border-radius:2px; }
+  .nav-cta:hover { background:var(--gold); color:var(--noir); }
+
+  .menu-toggle { display:none; flex-direction:column; justify-content:space-between; width:32px; height:20px; background:transparent; border:none; cursor:pointer; z-index:1001; position:relative; }
+  .menu-toggle span { width:100%; height:2px; background:var(--gold); border-radius:2px; transition:all 0.4s cubic-bezier(0.25, 0.8, 0.25, 1); transform-origin:right; }
+  .menu-toggle.active span:nth-child(1) { transform:rotate(-45deg) translate(-2px, -3px); }
+  .menu-toggle.active span:nth-child(2) { opacity:0; transform:translateX(20px); }
+  .menu-toggle.active span:nth-child(3) { transform:rotate(45deg) translate(-2px, 3px); }
+
+  @keyframes pulse-gold { 0% { box-shadow:0 0 0 0 rgba(201,168,76,0.4); } 70% { box-shadow:0 0 0 6px rgba(201,168,76,0); } 100% { box-shadow:0 0 0 0 rgba(201,168,76,0); } }
+
+  .mobile-menu-overlay { position:fixed; inset:0; background:rgba(var(--bg-rgb),0.85); backdrop-filter:blur(24px); -webkit-backdrop-filter:blur(24px); z-index:999; display:flex; align-items:center; justify-content:center; opacity:0; pointer-events:none; transition:all 0.5s cubic-bezier(0.25, 0.8, 0.25, 1); visibility:hidden; }
+  .mobile-menu-overlay.active { opacity:1; pointer-events:auto; visibility:visible; }
+  .mobile-bento-grid { display:grid; grid-template-columns:1fr 1fr; gap:12px; width:100%; max-width:500px; padding:0 24px; margin-top:40px; }
+  
+  .bento-card { background:var(--noir-3); border:1px solid rgba(var(--text-rgb),0.06); border-radius:20px; padding:24px; display:flex; flex-direction:column; justify-content:center; text-decoration:none; position:relative; overflow:hidden; transition:all 0.3s ease; opacity:0; transform:translateY(30px); }
+  .mobile-menu-overlay.active .bento-card { opacity:1; transform:translateY(0); transition:opacity 0.6s cubic-bezier(0.25, 0.8, 0.25, 1) var(--delay), transform 0.6s cubic-bezier(0.25, 0.8, 0.25, 1) var(--delay); }
+  .bento-card:active { transform:scale(0.97) !important; }
+  .bento-card.span-2 { grid-column:span 2; flex-direction:row; align-items:center; justify-content:flex-start; gap:16px; padding:28px 24px; }
+  
+  .bento-gold { background:linear-gradient(135deg, rgba(201,168,76,0.15) 0%, rgba(201,168,76,0.02) 100%); border:1px solid rgba(201,168,76,0.4); }
+  .bento-gold .bento-icon { background:var(--gold); color:var(--noir); width:48px; height:48px; border-radius:14px; display:flex; align-items:center; justify-content:center; flex-shrink:0; }
+  .bento-gold h3 { font-family:var(--serif); font-size:1.3rem; color:var(--gold-light); margin-bottom:4px; line-height:1.1; }
+  .bento-gold p { font-family:var(--sans); font-size:0.75rem; color:rgba(var(--text-rgb),0.7); }
+  .bento-arrow { position:absolute; top:24px; right:24px; color:var(--gold); font-size:1.2rem; font-weight:300; }
+
+  .bento-wpp { background:linear-gradient(135deg, rgba(37,211,102,0.15) 0%, rgba(37,211,102,0.02) 100%); border:1px solid rgba(37,211,102,0.3); }
+  .bento-wpp .bento-icon { background:#25D366; color:#FFF; width:48px; height:48px; border-radius:14px; display:flex; align-items:center; justify-content:center; flex-shrink:0; }
+  .bento-wpp h3 { font-family:var(--sans); font-size:1.1rem; color:var(--white); font-weight:500; margin-bottom:4px; }
+  .bento-wpp p { font-family:var(--sans); font-size:0.75rem; color:rgba(var(--text-rgb),0.6); }
+
+  .bento-link h3 { font-family:var(--serif); font-size:1.2rem; color:var(--white); margin-bottom:6px; font-weight:500; }
+  .bento-link p { font-family:var(--sans); font-size:0.7rem; color:var(--text-low); text-transform:uppercase; letter-spacing:0.1em; }
+
+  .floating-wpp { position:fixed; bottom:30px; right:30px; width:60px; height:60px; background:#25D366; color:#FFF; border-radius:50%; display:flex; align-items:center; justify-content:center; box-shadow:0 10px 25px rgba(37,211,102,0.3); z-index:900; transition:all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1); cursor:pointer; }
+  .floating-wpp:hover { transform:scale(1.1) translateY(-4px); box-shadow:0 15px 35px rgba(37,211,102,0.4); }
+  .floating-wpp svg { width:32px; height:32px; }
+
+  .theme-toggle { position:fixed; bottom:30px; left:30px; width:50px; height:50px; background:var(--noir-3); border:1px solid rgba(201,168,76,0.3); border-radius:50%; color:var(--gold); display:flex; align-items:center; justify-content:center; cursor:pointer; z-index:900; transition:all 0.3s; box-shadow:0 10px 25px rgba(0,0,0,0.2); }
+  .theme-toggle:hover { background:var(--gold); color:var(--noir); transform:scale(1.1) translateY(-2px); box-shadow:0 15px 35px rgba(201,168,76,0.3); }
+  .sun-icon { display:none; }
+  [data-theme="light"] .sun-icon { display:block; }
+  [data-theme="light"] .moon-icon { display:none; }
+
+  /* HERO */
+  #hero { min-height:100vh; display:grid; grid-template-columns:1fr 1fr; position:relative; overflow:hidden; }
+  .hero-left { display:flex; flex-direction:column; justify-content:center; padding:160px 80px 120px; position:relative; z-index:2; }
+  .hero-eyebrow { font-size:0.72rem; letter-spacing:0.25em; text-transform:uppercase; color:var(--gold); margin-bottom:28px; display:flex; align-items:center; gap:14px; opacity:0; animation:fadeUp 0.8s 0.2s forwards; }
+  .hero-eyebrow::before, .section-eyebrow::before { content:''; display:inline-block; width:40px; height:1px; background:var(--gold); }
+  .hero-h1 { font-family:var(--serif); font-size:clamp(3rem,5vw,5.5rem); font-weight:700; line-height:1.05; margin-bottom:16px; opacity:0; animation:fadeUp 0.9s 0.4s forwards; }
+  .hero-h1 em { font-style:italic; font-weight:400; color:var(--gold-light); display:block; }
+  .hero-sub { font-family:var(--serif2); font-size:1.3rem; font-weight:300; color:var(--text-mid); line-height:1.6; max-width:480px; margin:28px 0 48px; opacity:0; animation:fadeUp 0.9s 0.6s forwards; }
+  .hero-actions { display:flex; gap:20px; align-items:center; opacity:0; animation:fadeUp 0.9s 0.8s forwards; }
+  .btn-primary { background:var(--gold); color:#0a0a0a; padding:16px 36px; font-size:0.8rem; letter-spacing:0.1em; text-transform:uppercase; font-weight:500; text-decoration:none; display:inline-block; transition:all 0.35s ease; position:relative; overflow:hidden; border:none; cursor:pointer; }
+  .btn-primary::after { content:''; position:absolute; top:0; left:-100%; width:100%; height:100%; background:rgba(var(--text-rgb),0.15); transition:left 0.4s ease; }
+  .btn-primary:hover::after { left:100%; }
+  .btn-primary:hover { background:var(--gold-light); transform:translateY(-2px); box-shadow:0 8px 30px rgba(201,168,76,0.3); }
+  .btn-ghost { color:var(--white); font-size:0.78rem; letter-spacing:0.08em; text-decoration:none; display:flex; align-items:center; gap:10px; transition:color 0.3s; }
+  .btn-ghost:hover { color:var(--gold); }
+  .btn-ghost svg { transition:transform 0.3s; }
+  .btn-ghost:hover svg { transform:translateX(4px); }
+  .hero-stats { margin-top:80px; display:flex; gap:56px; opacity:0; animation:fadeUp 0.9s 1s forwards; }
+  .stat-num { font-family:var(--serif); font-size:2.4rem; font-weight:700; color:var(--gold-light); display:block; line-height:1; }
+  .stat-label { font-size:0.72rem; letter-spacing:0.12em; text-transform:uppercase; color:var(--text-low); margin-top:6px; display:block; }
+  
+  .hero-right { position:relative; display:flex; align-items:center; justify-content:center; padding: 120px 40px 80px; }
+  .hero-img-container { position:relative; width: 100%; max-width: 420px; aspect-ratio: 3/4; opacity:0; animation:fadeUp 1.2s 0.4s forwards; z-index: 2; margin-left: 40px; }
+  .hero-img-container::before { content:''; position:absolute; top:-20px; left:-20px; right:20px; bottom:20px; border:1px solid rgba(201,168,76,0.25); z-index: -1; }
+  .hero-img-container::after { content:''; position:absolute; bottom:-20px; right:-20px; top:20px; left:20px; border:1px solid rgba(201,168,76,0.08); z-index: -1; }
+  .hero-img-box { width: 100%; height: 100%; position:relative; background: url('uploads/cfg_hero_foto_69f11e9766c57.png') center top/cover no-repeat; border: 1px solid rgba(201,168,76,0.15); box-shadow: 0 40px 80px rgba(0,0,0,0.8); }
+  .hero-img-box::after { content: ''; position:absolute; inset:0; background: linear-gradient(to top, var(--noir) 0%, transparent 25%); pointer-events:none; }
+  .hero-ornament { position:absolute; bottom:-45px; right:-45px; opacity:0.3; z-index:3; }
+
+  /* GERAL */
+  section { position:relative; overflow:hidden; }
+  .container { max-width:1280px; margin:0 auto; padding:0 60px; }
+  .section-eyebrow { font-size:0.7rem; letter-spacing:0.25em; text-transform:uppercase; color:var(--gold); display:flex; align-items:center; gap:14px; margin-bottom:20px; }
+  .section-title { font-family:var(--serif); font-size:clamp(2rem,3.5vw,3.8rem); font-weight:700; line-height:1.1; }
+  .section-title em { font-style:italic; font-weight:400; color:var(--gold-light); }
+  .gold-divider { width:60px; height:1px; background:var(--gold); margin:32px 0; }
+
+  /* ATUAÇÃO */
+  #areas { background:var(--noir-2); padding:140px 0; }
+  .areas-grid { display:grid; grid-template-columns:1fr 1fr; gap:80px; align-items:center; margin-top:80px; }
+  .areas-text p { font-family:var(--serif2); font-size:1.2rem; font-weight:300; color:rgba(var(--text-rgb),0.75); line-height:1.85; margin-bottom:24px; }
+  .areas-text p:last-child { margin-bottom:0; color:var(--gold-light); font-style:italic; font-size:1.3rem; }
+  .areas-cards { display:grid; grid-template-columns:1fr 1fr; gap:16px; }
+  .area-card { background:var(--noir-3); border:1px solid rgba(201,168,76,0.1); padding:32px 28px; position:relative; transition:all 0.4s ease; overflow:hidden; text-decoration:none; display:block; cursor:pointer; }
+  .area-card::before { content:''; position:absolute; bottom:0; left:0; width:0; height:2px; background:var(--gold); transition:width 0.4s ease; }
+  .area-card:hover { border-color:rgba(201,168,76,0.3); transform:translateY(-4px); }
+  .area-card:hover::before { width:100%; }
+  .area-card-icon { width:40px; height:40px; margin-bottom:20px; }
+  .area-card h3 { font-family:var(--serif); font-size:1rem; font-weight:600; margin-bottom:10px; color:var(--white); }
+  .area-card p { font-size:0.82rem; color:var(--text-low); line-height:1.6; }
+  .area-card-num { position:absolute; top:20px; right:20px; font-family:var(--serif); font-size:0.8rem; color:rgba(201,168,76,0.2); font-weight:700; }
+
+  /* SOBRE */
+  #quem { padding:160px 0; background:var(--noir); }
+  .quem-inner { display:grid; grid-template-columns:5fr 7fr; gap:120px; align-items:center; }
+  .quem-img { position:relative; }
+  .quem-photo-frame { width:100%; aspect-ratio:3/4; background:var(--photo-grad); border:1px solid rgba(201,168,76,0.15); position:relative; overflow:hidden; transition:background 0.4s ease; }
+  .quem-photo-frame::before { content:''; position:absolute; inset:14px; border:1px solid rgba(201,168,76,0.07); z-index:2; pointer-events:none; }
+  .quem-photo-frame img { width:100%; height:100%; object-fit:cover; display:block; filter:grayscale(10%) contrast(1.05); transition:filter 0.5s; }
+  .quem-photo-frame:hover img { filter:grayscale(0%) contrast(1); }
+  .quem-badge { position:absolute; bottom:-24px; right:-24px; width:120px; height:120px; background:var(--gold); display:flex; flex-direction:column; align-items:center; justify-content:center; z-index:2; }
+  .quem-badge span:first-child { font-family:var(--serif); font-size:2.2rem; font-weight:700; color:#0a0a0a; line-height:1; }
+  .quem-badge span:last-child { font-size:0.62rem; letter-spacing:0.08em; text-transform:uppercase; color:rgba(10,10,10,0.7); text-align:center; max-width:80px; }
+  .quem-name { font-family:var(--serif); font-size:0.75rem; letter-spacing:0.2em; text-transform:uppercase; color:var(--gold); margin-bottom:16px; }
+  .quem-title { font-family:var(--serif); font-size:clamp(2rem,3vw,3.2rem); font-weight:700; line-height:1.1; margin-bottom:32px; }
+  .quem-title em { font-style:italic; font-weight:400; color:var(--gold-light); }
+  .quem-bio { font-family:var(--serif2); font-size:1.15rem; font-weight:300; line-height:1.9; color:rgba(var(--text-rgb),0.7); margin-bottom:40px; }
+  .quem-certs { display:flex; flex-direction:column; gap:12px; margin-bottom:48px; }
+  .cert-item { display:flex; align-items:center; gap:14px; font-size:0.82rem; letter-spacing:0.04em; color:var(--text-mid); }
+  .cert-dot { width:6px; height:6px; background:var(--gold); border-radius:50%; flex-shrink:0; }
+
+  /* ESCRITORIO */
+  #escritorio { background:var(--noir-2); padding:140px 0; position:relative; }
+  .escritorio-bg { position:absolute; inset:0; background:radial-gradient(ellipse 60% 50% at 80% 50%, rgba(201,168,76,0.04) 0%, transparent 70%); }
+  .escritorio-inner { display:grid; grid-template-columns:1fr 1fr; gap:100px; align-items:center; }
+  .escritorio-desc { font-family:var(--serif2); font-size:1.15rem; font-weight:300; color:rgba(var(--text-rgb),0.7); line-height:1.85; margin:28px 0 56px; }
+  .pilares { display:flex; flex-direction:column; }
+  .pilar { display:grid; grid-template-columns:60px 1fr; gap:24px; padding:28px 0; border-bottom:1px solid rgba(var(--text-rgb),0.06); transition:all 0.3s; cursor:pointer; }
+  .pilar:last-child { border-bottom:none; }
+  .pilar:hover .pilar-num { color:var(--gold); }
+  .pilar-num { font-family:var(--serif); font-size:1.6rem; font-weight:700; color:rgba(201,168,76,0.2); transition:color 0.3s; line-height:1; }
+  .pilar-body h4 { font-family:var(--serif); font-size:1rem; font-weight:600; margin-bottom:6px; color:var(--white); }
+  .pilar-body p { font-size:0.83rem; color:var(--text-low); line-height:1.6; }
+  
+  .esc-card-stack { position:relative; height:500px; }
+  .esc-card { position:absolute; border:1px solid rgba(201,168,76,0.15); padding:48px 40px; }
+  #escritorio .esc-card:nth-child(1) { background: var(--noir-3) !important; transition: transform 0.6s cubic-bezier(0.25, 0.8, 0.25, 1), box-shadow 0.6s ease, border-color 0.6s ease; top:0; left:0; right:40px; bottom:40px; }
+  #escritorio .esc-card:nth-child(2) { background: var(--noir) !important; overflow: hidden; top:40px; left:40px; right:0; bottom:0; display:flex; flex-direction:column; justify-content:flex-end; }
+  #escritorio .esc-card:nth-child(2)::before { content: ''; position: absolute; inset: 0; background: url('https://i.imgur.com/ieYRLuv.jpeg') center/cover no-repeat; filter: grayscale(100%) brightness(0.5); opacity: 0.25; transform: scale(1); transition: all 0.8s cubic-bezier(0.25, 0.8, 0.25, 1); z-index: 0; }
+  #escritorio .esc-card:nth-child(2)::after { content: ''; position: absolute; inset: 0; background: linear-gradient(to bottom, rgba(var(--bg-rgb),0.1) 0%, rgba(var(--bg-rgb),0.95) 100%); z-index: 1; transition: background 0.4s ease;}
+  #escritorio .esc-card-label, #escritorio .esc-card-quote { position: relative; z-index: 2; }
+  #escritorio .esc-card-stack:hover .esc-card:nth-child(2)::before { transform: scale(1.1); filter: grayscale(0%) brightness(0.85); opacity: 0.85; }
+  #escritorio .esc-card-stack:hover .esc-card:nth-child(1) { transform: translate(-12px, -12px); border-color: rgba(201,168,76,0.4); box-shadow: -15px -15px 40px rgba(0,0,0,0.2); }
+
+  .esc-card-label { font-size:0.7rem; letter-spacing:0.2em; text-transform:uppercase; color:var(--gold); margin-bottom:16px; }
+  .esc-card-quote { font-family:var(--serif); font-size:1.5rem; font-style:italic; line-height:1.5; color:var(--cream); }
+  .esc-card-quote span { color:var(--gold-light); }
+  .esc-card-inner-content { display:flex; flex-direction:column; height:100%; justify-content:space-between; }
+  .esc-metric { text-align:center; }
+  .esc-metric-val { font-family:var(--serif); font-size:3rem; font-weight:700; color:var(--gold-light); display:block; line-height:1; }
+  .esc-metric-lbl { font-size:0.7rem; letter-spacing:0.15em; text-transform:uppercase; color:var(--text-low); display:block; margin-top:8px; }
+  .esc-metrics-row { display:grid; grid-template-columns:1fr 1fr; gap:24px; }
+
+  /* ATENDIMENTO */
+  #atendimento { padding:140px 0; background:var(--noir); }
+  .atend-header { text-align:center; margin-bottom:80px; }
+  .atend-header .section-eyebrow { justify-content:center; }
+  .atend-header .section-eyebrow::before { display:none; }
+  .atend-steps { display:grid; grid-template-columns:repeat(4, 1fr); gap:0; position:relative; margin-bottom:80px; }
+  .atend-steps::before { content:''; position:absolute; top:48px; left:12.5%; right:12.5%; height:1px; background:linear-gradient(to right, transparent, rgba(201,168,76,0.3), rgba(201,168,76,0.3), transparent); }
+  .step-item { display:flex; flex-direction:column; align-items:center; text-align:center; padding:0 24px; }
+  .step-circle { width:96px; height:96px; border:1px solid rgba(201,168,76,0.3); border-radius:50%; display:flex; align-items:center; justify-content:center; margin-bottom:28px; background:var(--noir); position:relative; transition:all 0.4s; }
+  .step-item:hover .step-circle { background:rgba(201,168,76,0.08); border-color:var(--gold); box-shadow:0 0 30px rgba(201,168,76,0.15); }
+  .step-num { position:absolute; top:-6px; right:-6px; width:24px; height:24px; background:var(--gold); border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:0.65rem; font-weight:500; color:#0a0a0a; }
+  .step-icon { color:var(--gold); }
+  .step-h { font-family:var(--serif); font-size:1.1rem; font-weight:600; margin-bottom:12px; color:var(--white); }
+  .step-p { font-size:0.82rem; color:var(--text-low); line-height:1.65; }
+  .atend-cta { text-align:center; }
+  .btn-large { background:var(--gold); color:#0a0a0a; padding:20px 56px; font-size:0.82rem; letter-spacing:0.12em; text-transform:uppercase; font-weight:500; text-decoration:none; display:inline-block; transition:all 0.35s ease; position:relative; overflow:hidden; border:none; cursor:pointer; }
+  .btn-large::after { content:''; position:absolute; top:0; left:-100%; width:100%; height:100%; background:rgba(var(--text-rgb),0.15); transition:left 0.4s ease; }
+  .btn-large:hover::after { left:100%; }
+  .btn-large:hover { background:var(--gold-light); transform:translateY(-3px); box-shadow:0 12px 40px rgba(201,168,76,0.3); }
+
+  /* FAQ */
+  #faq { background:var(--noir-2); padding:140px 0; }
+  .faq-inner { display:grid; grid-template-columns:4fr 8fr; gap:100px; align-items:start; }
+  .faq-sticky { position:sticky; top:100px; }
+  .faq-list { display:flex; flex-direction:column; }
+  .faq-item { border-bottom:1px solid rgba(var(--text-rgb),0.07); overflow:hidden; }
+  .faq-q { width:100%; background:none; border:none; padding:28px 0; display:flex; justify-content:space-between; align-items:flex-start; gap:24px; text-align:left; cursor:pointer; }
+  .faq-q-text { font-family:var(--serif); font-size:1.05rem; font-weight:600; color:var(--white); line-height:1.4; transition:color 0.3s; }
+  .faq-q:hover .faq-q-text { color:var(--gold-light); }
+  .faq-icon { width:28px; height:28px; border:1px solid rgba(201,168,76,0.3); border-radius:50%; display:flex; align-items:center; justify-content:center; flex-shrink:0; color:var(--gold); transition:all 0.3s; }
+  .faq-item.open .faq-icon { background:var(--gold); color:var(--noir); transform:rotate(45deg); }
+  .faq-a { max-height:0; overflow:hidden; transition:max-height 0.5s ease; }
+  .faq-item.open .faq-a { max-height:600px; transition:max-height 0.6s ease-in-out; }
+  .faq-a-inner { padding-bottom:28px; font-family:var(--serif2); font-size:1rem; font-weight:300; color:rgba(var(--text-rgb),0.65); line-height:1.85; }
+
+  /* CONTATO / FOOTER */
+  #contato { background:var(--noir); padding:160px 0 40px; position:relative; overflow:hidden; border-top: 1px solid rgba(201,168,76,0.1); }
+  .contato-bg { position:absolute; inset:0; background:radial-gradient(circle at 80% 100%, rgba(201,168,76,0.08) 0%, transparent 60%); z-index:0; }
+  .contato-watermark { position:absolute; bottom:-2vw; left:50%; transform:translateX(-50%); font-family:var(--serif); font-size:13.5vw; font-weight:900; color:rgba(var(--text-rgb),0.015); white-space:nowrap; pointer-events:none; z-index:0; line-height:1; }
+  .contato-inner { position:relative; z-index:1; display:grid; grid-template-columns:1fr 1fr; gap:80px; align-items:center; margin-bottom:100px; }
+  .contato-content { max-width:600px; }
+  .contato-title { font-family:var(--serif); font-size:clamp(2.5rem,4vw,4.5rem); font-weight:700; line-height:1.05; margin-bottom:24px; color:var(--white); }
+  .contato-title em { font-style:italic; font-weight:400; color:var(--gold-light); }
+  .contato-sub { font-family:var(--serif2); font-size:1.25rem; color:rgba(var(--text-rgb),0.65); line-height:1.7; margin-bottom:48px; }
+  
+  .contato-btn { display:inline-flex; align-items:center; justify-content:center; gap:12px; background:linear-gradient(135deg, var(--gold-light), var(--gold)); color:#0a0a0a; padding:20px 44px; font-size:0.85rem; letter-spacing:0.08em; text-transform:uppercase; font-weight:600; text-decoration:none; transition:all 0.4s cubic-bezier(0.25, 0.8, 0.25, 1); border-radius:2px; box-shadow: 0 12px 30px rgba(201,168,76,0.15); cursor:pointer; }
+  .contato-btn:hover { transform:translateY(-4px); box-shadow:0 16px 40px rgba(201,168,76,0.3); background:linear-gradient(135deg, #F5EDCF, var(--gold-light)); }
+
+  .contato-info { display:grid; grid-template-columns:1fr 1fr; gap:40px; border-left:1px solid rgba(201,168,76,0.15); padding-left:80px; }
+  .info-block h4 { font-family:var(--sans); font-size:0.75rem; letter-spacing:0.15em; text-transform:uppercase; color:var(--gold); margin-bottom:16px; }
+  .info-block p, .info-block a { font-family:var(--sans); font-size:0.95rem; color:rgba(var(--text-rgb),0.7); line-height:1.7; text-decoration:none; transition:color 0.3s; display:block; cursor:pointer; }
+  .info-block a:hover { color:var(--gold-light); }
+  .info-block .social-links { display:flex; gap:16px; margin-top:8px; }
+  .info-block .social-links a { width:40px; height:40px; border:1px solid rgba(201,168,76,0.3); border-radius:50%; display:flex; align-items:center; justify-content:center; color:var(--gold); transition:all 0.3s; cursor:pointer; }
+  .info-block .social-links a:hover { background:var(--gold); color:var(--noir); transform:translateY(-3px); }
+
+  .footer-divider { width:100%; height:1px; background:linear-gradient(to right, rgba(201,168,76,0.05), rgba(201,168,76,0.3), rgba(201,168,76,0.05)); margin-bottom:40px; position:relative; z-index:1; }
+  
+  .footer-bottom { position:relative; z-index:1; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:24px; }
+  .footer-logo-wrap { display:flex; align-items:center; gap:24px; }
+  .footer-img { height:65px; width:auto; object-fit:contain; opacity:0.9; transition:opacity 0.3s; cursor:pointer; }
+  .footer-img:hover { opacity:1; }
+  .footer-oab { font-family:var(--sans); font-size:0.75rem; color:rgba(var(--text-rgb),0.5); letter-spacing:0.1em; text-transform:uppercase; border-left:1px solid rgba(201,168,76,0.3); padding-left:24px; }
+  
+  .footer-copy-wrap { text-align:right; display:flex; flex-direction:column; gap:8px; }
+  .footer-copy { font-size:0.8rem; color:rgba(var(--text-rgb),0.5); letter-spacing:0.04em; }
+  .footer-credit { font-size:0.75rem; color:rgba(var(--text-rgb),0.4); letter-spacing:0.04em; }
+  .footer-credit .heart { color:#e07070; font-size:0.85rem; }
+  .footer-credit a { color:var(--gold); text-decoration:none; font-weight:500; transition:color 0.3s; cursor:pointer; }
+  .footer-credit a:hover { color:var(--gold-light); }
+
+  .reveal { opacity:0; transform:translateY(30px); transition:opacity 0.8s ease, transform 0.8s ease; }
+  .reveal.visible { opacity:1; transform:translateY(0); }
+  .reveal-delay-1 { transition-delay:0.1s; }
+  .reveal-delay-2 { transition-delay:0.2s; }
+  
+  @keyframes fadeUp { from { opacity:0; transform:translateY(20px); } to { opacity:1; transform:translateY(0); } }
+
+  @media (max-width: 1024px) {
+    nav { padding:20px 32px; } nav.scrolled { padding:14px 32px; }
+    .logo-img { height:55px; }
+    .nav-center, .nav-cta { display:none; }
+    .menu-toggle { display:flex; }
+    .container { padding:0 32px; }
+#hero { grid-template-columns:1fr; } 
+.hero-left { padding:120px 32px 40px; } 
+.hero-right { padding: 0 32px 80px; display: flex; } 
+.hero-img-container { margin-left: 0; margin: 0 auto; max-width: 340px; }
+    .areas-grid, .quem-inner, .escritorio-inner, .faq-inner { grid-template-columns:1fr; gap:48px; }
+    .quem-img { max-width:340px; margin: 0 auto; } .atend-steps { grid-template-columns:1fr 1fr; } .atend-steps::before { display:none; }
+    
+    .contato-inner { grid-template-columns:1fr; gap:60px; text-align:center; }
+    .contato-content { margin:0 auto; }
+    .contato-info { border-left:none; padding-left:0; border-top:1px solid rgba(201,168,76,0.15); padding-top:60px; text-align:center; }
+    .info-block .social-links { justify-content:center; }
+    .footer-bottom { flex-direction:column; justify-content:center; text-align:center; }
+    .footer-logo-wrap { flex-direction:column; gap:16px; }
+    .footer-oab { border-left:none; padding-left:0; border-top:1px solid rgba(201,168,76,0.3); padding-top:16px; }
+    .footer-copy-wrap { text-align:center; margin-top:16px; }
+    .faq-sticky { position:static; }
+  }
+  @media (max-width: 640px) {
+    .areas-cards, .atend-steps { grid-template-columns:1fr; }
+    .hero-stats { gap:32px; flex-wrap:wrap; }
+    .esc-card-stack { height:auto; } .esc-card { position:static; margin-bottom:16px; }
+    .contato-info { grid-template-columns:1fr; gap:40px; }
+  }
+</style>
+</head>
+<body>
+
+<a href="https://wa.me/5566999155486?text=Ol%C3%A1%2C+Dra.+Dayana.+Gostaria+de+uma+assessoria." class="floating-wpp" target="_blank" aria-label="Falar no WhatsApp">
+  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.124.555 4.122 1.528 5.854L.057 23.142a.5.5 0 00.611.648l5.457-1.431A11.944 11.944 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.917a9.923 9.923 0 01-5.065-1.385l-.363-.215-3.767.988 1.007-3.669-.236-.377A9.917 9.917 0 012.083 12C2.083 6.514 6.514 2.083 12 2.083S21.917 6.514 21.917 12 17.486 21.917 12 21.917z"/></svg>
+</a>
+
+<button class="theme-toggle" id="themeToggle" aria-label="Alternar Tema">
+  <svg class="sun-icon" width="20" height="20" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z" /></svg>
+  <svg class="moon-icon" width="20" height="20" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z" /></svg>
+</button>
+
+<nav id="navbar">
+  <a href="#hero" class="nav-logo">
+    <img src="https://i.imgur.com/HKnZY51.png" alt="Dra. Dayana Gonçalves" class="logo-img">
+  </a>
+  <div class="nav-center">
+    <ul class="nav-links">
+      <li><a href="#areas">Atuação</a></li>
+      <li><a href="#quem">Sobre</a></li>
+      <li><a href="#escritorio">Escritório</a></li>
+      <li><a href="#faq">FAQ</a></li>
+    </ul>
+    <a href="/usucapiao.php" class="nav-highlight-link">
+      <span class="live-dot"></span> Usucapião e Regularização
+    </a>
+  </div>
+  <div class="nav-right">
+    <a href="https://wa.me/5566999155486?text=Ol%C3%A1%2C+Dra.+Dayana.+Gostaria+de+uma+assessoria." target="_blank" class="nav-cta">Falar com a Dra.</a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir Menu"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<div class="mobile-menu-overlay" id="mobileMenu">
+  <div class="mobile-bento-grid">
+    <a href="/usucapiao.php" class="bento-card span-2 bento-gold" style="--delay: 0.1s">
+      <div class="bento-icon"><svg width="24" height="24" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/></svg></div>
+      <div class="bento-content"><h3>Usucapião e Regularização</h3><p>Acesse a página exclusiva desta especialidade</p></div>
+      <div class="bento-arrow">↗</div>
+    </a>
+    <a href="https://wa.me/5566999155486?text=Ol%C3%A1%2C+Dra.+Dayana.+Gostaria+de+uma+assessoria." target="_blank" class="bento-card span-2 bento-wpp" style="--delay: 0.2s">
+      <div class="bento-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.124.555 4.122 1.528 5.854L.057 23.142a.5.5 0 00.611.648l5.457-1.431A11.944 11.944 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.917a9.923 9.923 0 01-5.065-1.385l-.363-.215-3.767.988 1.007-3.669-.236-.377A9.917 9.917 0 012.083 12C2.083 6.514 6.514 2.083 12 2.083S21.917 6.514 21.917 12 17.486 21.917 12 21.917z"/></svg></div>
+      <div class="bento-content"><h3>Falar com a Dra.</h3><p>Atendimento online e presencial</p></div>
+    </a>
+    <a href="#areas" class="bento-card bento-link" style="--delay: 0.3s"><h3>Atuação</h3><p>Nossas soluções</p></a>
+    <a href="#quem" class="bento-card bento-link" style="--delay: 0.4s"><h3>Sobre</h3><p>Conheça a Dra.</p></a>
+    <a href="#escritorio" class="bento-card bento-link" style="--delay: 0.5s"><h3>Escritório</h3><p>Nossa estrutura</p></a>
+    <a href="#faq" class="bento-card bento-link" style="--delay: 0.6s"><h3>FAQ</h3><p>Dúvidas comuns</p></a>
+  </div>
+</div>
+
+<section id="hero">
+  <div class="hero-left">
+    <div class="hero-eyebrow">Direito Imobiliário/ Leilão de imóveis</div>
+    <h1 class="hero-h1">Segurança jurídica<br><em>em cada lance.</em></h1>
+    <p class="hero-sub">Da análise do edital à imissão na posse — assessoria especializada para você investir com inteligência e mitigar os riscos no universo dos leilões de imóveis.</p>
+    <div class="hero-actions">
+      <a href="https://wa.me/5566999155486?text=Ol%C3%A1%2C+Dra.+Dayana.+Gostaria+de+uma+assessoria." target="_blank" class="btn-primary">Quero assessoria jurídica</a>
+      <a href="#quem" class="btn-ghost">Conheça a Dra. <svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg></a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat-item"><span class="stat-num">12+</span><span class="stat-label">Anos de experiência</span></div>
+      <div class="stat-item"><span class="stat-num">500+</span><span class="stat-label">Clientes atendidos</span></div>
+      <div class="stat-item"><span class="stat-num">100%</span><span class="stat-label">Dedicação a você</span></div>
+    </div>
+  </div>
+  <div class="hero-right">
+    <div class="hero-img-container">
+      <div class="hero-img-box"></div>
+      <svg class="hero-ornament" width="140" height="140" viewBox="0 0 140 140" fill="none">
+        <circle cx="70" cy="70" r="68" stroke="rgba(201,168,76,0.3)" stroke-width="1"/>
+        <circle cx="70" cy="70" r="50" stroke="rgba(201,168,76,0.2)" stroke-width="1"/>
+        <line x1="2" y1="70" x2="138" y2="70" stroke="rgba(201,168,76,0.15)" stroke-width="1"/>
+        <line x1="70" y1="2" x2="70" y2="138" stroke="rgba(201,168,76,0.15)" stroke-width="1"/>
+        <circle cx="70" cy="70" r="4" fill="rgba(201,168,76,0.4)"/>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<section id="areas">
+  <div class="container">
+    <div class="areas-grid">
+      <div class="areas-text reveal">
+        <div class="section-eyebrow">Áreas de Atuação</div>
+        <h2 class="section-title">Soluções jurídicas<br><em>sob medida</em></h2>
+        <div class="gold-divider"></div>
+        <p>Arrematantes perdem fortunas em leilões: 30% anulados por falhas processuais (penhora irregular, embargos pendentes), débitos IPTU/condomínio não informados, posse contestada por ocupantes. Ex: Você paga 50% a menos, mas gasta R$ 200k em brigas judiciais e o seu retorno despenca!</p>
+        <p>Nossa análise minuciosa verifica edital (prazos/publicação), matrícula (ônus/penhoras) e processo completo (histórico de nulidades). Relatório com probabilidade de sucesso e riscos top 3.</p>
+        <p>Meu objetivo é proporcionar soluções jurídicas eficazes e personalizadas, com foco na transparência e na proteção dos interesses de cada  investidor.</p>
+      </div>
+      <div class="areas-cards reveal reveal-delay-2">
+        <a href="#" class="area-card">
+          <span class="area-card-num">01</span>
+          <svg class="area-card-icon" fill="none" viewBox="0 0 40 40" stroke="rgba(201,168,76,0.7)" stroke-width="1.5"><rect x="4" y="8" width="32" height="28" rx="1"/><path d="M12 8V6a8 8 0 0116 0v2"/><path d="M15 20h10M15 26h6"/></svg>
+          <h3>Leilões Judiciais</h3><p>Análise completa de editais, due diligence jurídica e acompanhamento desde o lance até o registro.</p>
+        </a>
+        <a href="#" class="area-card">
+          <span class="area-card-num">02</span>
+          <svg class="area-card-icon" fill="none" viewBox="0 0 40 40" stroke="rgba(201,168,76,0.7)" stroke-width="1.5"><path d="M20 4L4 16v22h32V16z"/><rect x="14" y="24" width="12" height="14"/><path d="M14 20h12"/></svg>
+          <h3>Leilões Extrajudiciais</h3><p>Assessoria em leilões de banco e garantia, verificando ônus, dívidas e condições do imóvel.</p>
+        </a>
+        <a href="#" class="area-card">
+          <span class="area-card-num">03</span>
+          <svg class="area-card-icon" fill="none" viewBox="0 0 40 40" stroke="rgba(201,168,76,0.7)" stroke-width="1.5"><circle cx="20" cy="20" r="16"/><path d="M20 12v8l6 4"/></svg>
+          <h3>Imissão na Posse</h3><p>Condução ágil do processo de desocupação de imóveis arrematados, com todos os mecanismos legais.</p>
+        </a>
+        <a href="#" class="area-card">
+          <span class="area-card-num">04</span>
+          <svg class="area-card-icon" fill="none" viewBox="0 0 40 40" stroke="rgba(201,168,76,0.7)" stroke-width="1.5"><path d="M8 32l8-12 8 6 8-14"/><circle cx="32" cy="12" r="2" fill="rgba(201,168,76,0.7)" stroke="none"/></svg>
+          <h3>Assessoria para Investidores</h3><p>Estratégia personalizada para maximizar retorno, da identificação de oportunidades ao fechamento.</p>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="quem">
+  <div class="container">
+    <div class="quem-inner">
+      <div class="quem-img reveal">
+        <div class="quem-photo-frame">
+          <img src="uploads/cfg_sobre_foto_6a8b07e0d298d.png" alt="Dra. Dayana Gonçalves">
+        </div>
+        <div class="quem-badge"><span>12</span><span>anos de atuação</span></div>
+      </div>
+      <div class="quem-content reveal reveal-delay-2">
+        <div class="quem-name">Quem irá trabalhar ao seu favor</div>
+        <h2 class="quem-title">Dra. Dayana<br><em>Gonçalves Rosa</em></h2>
+        <p class="quem-bio">Navegar pelo universo dos leilões de imóveis pode ser desafiador. É por isso que, há 12 anos, me dedico a transformar complexidade em clareza e incerteza em resultados, com uma sólida base em Direito Imobiliário.</p>
+        <div class="quem-certs">
+          <div class="cert-item"><div class="cert-dot"></div>Especialista em Direito Imobiliário</div>
+          <div class="cert-item"><div class="cert-dot"></div>RID — Regularização de Imóveis Descomplicada</div>
+          <div class="cert-item"><div class="cert-dot"></div>PML — Primeiro Milhão em Leilão de Imóveis</div>
+          <div class="cert-item"><div class="cert-dot"></div>12+ anos de experiência em leilões judiciais e extrajudiciais</div>
+        </div>
+        <a href="https://wa.me/5566999155486?text=Ol%C3%A1%2C+Dra.+Dayana.+Gostaria+de+uma+assessoria." target="_blank" class="btn-primary">Agendar consulta</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="escritorio">
+  <div class="escritorio-bg"></div>
+  <div class="container">
+    <div class="escritorio-inner">
+      <div class="escritorio-text reveal">
+        <div class="section-eyebrow">O Escritório</div>
+        <h2 class="section-title">Dedicação, lealdade e<br><em>eficiência.</em></h2>
+        <p class="escritorio-desc">O escritório está plenamente apto a atender às demandas dos clientes com transparência, compromisso e atendimento especializado, buscando o melhor retorno para o seu investimento.</p>
+        <div class="pilares">
+          <div class="pilar"><div class="pilar-num">01</div><div class="pilar-body"><h4>Entre em contato</h4><p>Fale pelo WhatsApp através dos botões disponíveis no site para iniciar seu atendimento.</p></div></div>
+          <div class="pilar"><div class="pilar-num">02</div><div class="pilar-body"><h4>Atendimento ágil</h4><p>Análise imediata do seu caso com elaboração de estratégia personalizada.</p></div></div>
+          <div class="pilar"><div class="pilar-num">03</div><div class="pilar-body"><h4>Transparência total</h4><p>Acompanhamento constante com esclarecimentos completos em cada etapa.</p></div></div>
+          <div class="pilar"><div class="pilar-num">04</div><div class="pilar-body"><h4>Sigilo e ética</h4><p>Suas informações e documentações tratadas com total sigilo profissional.</p></div></div>
+        </div>
+      </div>
+      <div class="escritorio-visual reveal reveal-delay-2">
+        <div class="esc-card-stack">
+          <div class="esc-card">
+            <div class="esc-card-inner-content">
+              <div class="esc-metrics-row">
+                <div class="esc-metric"><span class="esc-metric-val">60%</span><span class="esc-metric-lbl">desconto médio possível</span></div>
+                <div class="esc-metric"><span class="esc-metric-val">100%</span><span class="esc-metric-lbl">segurança jurídica</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="esc-card">
+            <div class="esc-card-label">Filosofia do escritório</div>
+            <div class="esc-card-quote">"Transformamos <span>complexidade</span> em clareza, e incerteza em <span>resultados</span>."</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="atendimento">
+  <div class="container">
+    <div class="atend-header reveal">
+      <div class="section-eyebrow">Como Funciona</div>
+      <h2 class="section-title">Entenda como será<br><em>seu atendimento</em></h2>
+    </div>
+    <div class="atend-steps reveal reveal-delay-1">
+      <div class="step-item"><div class="step-circle"><span class="step-num">01</span><svg class="step-icon" width="32" height="32" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"/></svg></div><h3 class="step-h">Contato</h3><p class="step-p">Entre em contato pelo WhatsApp através dos botões disponíveis no site.</p></div>
+      <div class="step-item"><div class="step-circle"><span class="step-num">02</span><svg class="step-icon" width="32" height="32" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg></div><h3 class="step-h">Atendimento Ágil</h3><p class="step-p">Análise imediata do seu caso e elaboração de uma estratégia personalizada.</p></div>
+      <div class="step-item"><div class="step-circle"><span class="step-num">03</span><svg class="step-icon" width="32" height="32" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg></div><h3 class="step-h">Transparência</h3><p class="step-p">Acompanhamento total do caso com esclarecimentos em cada etapa do processo.</p></div>
+      <div class="step-item"><div class="step-circle"><span class="step-num">04</span><svg class="step-icon" width="32" height="32" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/></svg></div><h3 class="step-h">Ética Profissional</h3><p class="step-p">Total sigilo e ética no tratamento das suas informações e documentações.</p></div>
+    </div>
+    <div class="atend-cta reveal reveal-delay-2">
+      <a href="https://wa.me/5566999155486?text=Ol%C3%A1%2C+Dra.+Dayana.+Gostaria+de+uma+assessoria." target="_blank" class="btn-large">Quero apoio jurídico personalizado</a>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="container">
+    <div class="faq-inner">
+      <div class="faq-sticky reveal">
+        <div class="section-eyebrow">FAQ</div>
+        <h2 class="section-title">Perguntas<br><em>frequentes</em></h2>
+        <div class="gold-divider"></div>
+        <p style="font-family:var(--serif2);font-size:1.05rem;color:rgba(var(--text-rgb),0.65);line-height:1.7;margin-bottom:40px;">Tire suas dúvidas sobre leilões de imóveis e entenda como posso ajudar você a investir com segurança.</p>
+        <a href="https://wa.me/5566999155486?text=Ol%C3%A1%2C+Dra.+Dayana.+Gostaria+de+uma+assessoria." target="_blank" class="btn-primary">Mais dúvidas? Fale comigo</a>
+      </div>
+      <div class="faq-list reveal reveal-delay-2">
+        <div class="faq-item"><button class="faq-q"><span class="faq-q-text">O que são leilões de imóveis e por que são uma oportunidade atraente?</span><span class="faq-icon"><svg width="12" height="12" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4v16m8-8H4"/></svg></span></button><div class="faq-a"><div class="faq-a-inner">Leilões de imóveis são eventos (judiciais ou extrajudiciais) onde propriedades são vendidas por valores abaixo do preço de mercado.</div></div></div><div class="faq-item"><button class="faq-q"><span class="faq-q-text">Comprar um imóvel em leilão é seguro?</span><span class="faq-icon"><svg width="12" height="12" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4v16m8-8H4"/></svg></span></button><div class="faq-a"><div class="faq-a-inner">Sim, é extremamente seguro desde que haja uma análise jurídica minuciosa e profissional.</div></div></div><div class="faq-item"><button class="faq-q"><span class="faq-q-text">Qual a principal vantagem do leilão em relação ao mercado tradicional?</span><span class="faq-icon"><svg width="12" height="12" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4v16m8-8H4"/></svg></span></button><div class="faq-a"><div class="faq-a-inner">A principal vantagem é o preço. É possível arrematar imóveis por valores até 60% abaixo da avaliação de mercado.</div></div></div><div class="faq-item"><button class="faq-q"><span class="faq-q-text">É necessário contratar um advogado para participar?</span><span class="faq-icon"><svg width="12" height="12" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4v16m8-8H4"/></svg></span></button><div class="faq-a"><div class="faq-a-inner">Absolutamente. Tentar navegar o complexo universo dos leilões sem assessoria especializada é um risco desnecessário.</div></div></div><div class="faq-item"><button class="faq-q"><span class="faq-q-text">Como funciona o processo de compra em leilão?</span><span class="faq-icon"><svg width="12" height="12" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4v16m8-8H4"/></svg></span></button><div class="faq-a"><div class="faq-a-inner">O processo envolve: Análise do Edital, Due Diligence, Habilitação, Participação com lances, Arrematação, Pagamento, Carta de Arrematação e Registro.</div></div></div><div class="faq-item"><button class="faq-q"><span class="faq-q-text">O que acontece se o imóvel arrematado estiver ocupado?</span><span class="faq-icon"><svg width="12" height="12" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4v16m8-8H4"/></svg></span></button><div class="faq-a"><div class="faq-a-inner">A ocupação é uma situação comum e previsível em leilões. Inicia-se um processo legal de imissão na posse.</div></div></div><div class="faq-item"><button class="faq-q"><span class="faq-q-text">Além do lance, quais outros custos devo considerar?</span><span class="faq-icon"><svg width="12" height="12" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4v16m8-8H4"/></svg></span></button><div class="faq-a"><div class="faq-a-inner">Comissão do leiloeiro (geralmente 5%), custas processuais, ITBI, custas de registro, possíveis dívidas de IPTU e condomínio.</div></div></div><div class="faq-item"><button class="faq-q"><span class="faq-q-text">Como iniciar minha jornada em leilões?</span><span class="faq-icon"><svg width="12" height="12" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4v16m8-8H4"/></svg></span></button><div class="faq-a"><div class="faq-a-inner">Basta entrar em contato pelo WhatsApp para agendarmos uma consulta.</div></div></div>      </div>
+    </div>
+  </div>
+</section>
+
+<footer id="contato">
+  <div class="contato-bg"></div>
+  <div class="contato-watermark">DAYANA GONÇALVES</div>
+  <div class="container">
+    <div class="contato-inner reveal">
+      <div class="contato-content">
+        <div class="section-eyebrow">Pronto para investir?</div>
+        <h2 class="contato-title">Proteja seu patrimônio com<br><em>segurança jurídica.</em></h2>
+        <p class="contato-sub">Agende uma consulta e descubra como nossa assessoria especializada pode transformar oportunidades em algo lucrativo e seguro.</p>
+        <a href="https://wa.me/5566999155486?text=Ol%C3%A1%2C+Dra.+Dayana.+Gostaria+de+uma+assessoria." target="_blank" class="contato-btn">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" style="margin-right:4px;"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.124.555 4.122 1.528 5.854L.057 23.142a.5.5 0 00.611.648l5.457-1.431A11.944 11.944 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.917a9.923 9.923 0 01-5.065-1.385l-.363-.215-3.767.988 1.007-3.669-.236-.377A9.917 9.917 0 012.083 12C2.083 6.514 6.514 2.083 12 2.083S21.917 6.514 21.917 12 17.486 21.917 12 21.917z"/></svg>
+          Falar no WhatsApp
+        </a>
+      </div>
+      <div class="contato-info">
+        <div class="info-block">
+          <h4>Atendimento</h4>
+          <p>Online para todo o Brasil<br>e presencial em Cuiabá.</p>
+          <br>
+          <h4>Contato</h4>
+          <a href="mailto:dayanagoncalves.oab@outlook.com">dayanagoncalves.oab@outlook.com</a>
+        </div>
+        <div class="info-block">
+          <h4>Acompanhe</h4>
+          <p>Siga nas redes para dicas exclusivas sobre leilões e direito imobiliário.</p>
+          <div class="social-links">
+            <a href="#" target="_blank" aria-label="Instagram">
+              <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+            </a>
+            <a href="#" target="_blank" aria-label="LinkedIn">
+              <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-divider reveal"></div>
+    <div class="footer-bottom reveal reveal-delay-1">
+      <div class="footer-logo-wrap">
+        <a href="#hero"><img src="https://i.imgur.com/HKnZY51.png" alt="Dra. Dayana Gonçalves" class="footer-img"></a>
+        <span class="footer-oab">OAB/MT 22438/B</span>
+      </div>
+      <div class="footer-copy-wrap">
+        <span class="footer-copy">© 2026 — Dra. Dayana Gonçalves. Todos os direitos reservados.</span>
+        <span class="footer-credit">Desenvolvido com <span class="heart">♥</span> por <a href="https://instagram.com/validuzstudio" target="_blank" rel="noopener noreferrer">Validuz Studio</a></span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const themeBtn = document.getElementById('themeToggle');
+  themeBtn.addEventListener('click', () => {
+    const currentTheme = document.documentElement.getAttribute('data-theme') || 'dark';
+    const newTheme = currentTheme === 'light' ? 'dark' : 'light';
+    document.documentElement.setAttribute('data-theme', newTheme);
+    localStorage.setItem('theme', newTheme);
+  });
+
+  const menuToggle = document.getElementById('menuToggle');
+  const mobileMenu = document.getElementById('mobileMenu');
+  const bentoLinks = document.querySelectorAll('.bento-card');
+  menuToggle.addEventListener('click', () => {
+    menuToggle.classList.toggle('active');
+    mobileMenu.classList.toggle('active');
+    document.body.style.overflow = mobileMenu.classList.contains('active') ? 'hidden' : '';
+  });
+  bentoLinks.forEach(link => {
+    link.addEventListener('click', () => {
+      menuToggle.classList.remove('active');
+      mobileMenu.classList.remove('active');
+      document.body.style.overflow = '';
+    });
+  });
+
+  const navbar = document.getElementById('navbar');
+  window.addEventListener('scroll', () => { navbar.classList.toggle('scrolled', window.scrollY > 60); });
+
+  const reveals = document.querySelectorAll('.reveal');
+  const observer = new IntersectionObserver((entries) => { entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); }); }, { threshold: 0.12 });
+  reveals.forEach(el => observer.observe(el));
+
+  document.querySelectorAll('.faq-q').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const item = btn.closest('.faq-item');
+      const wasOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item.open').forEach(i => i.classList.remove('open'));
+      if (!wasOpen) item.classList.add('open');
+    });
+  });
+
+  function animateCounters() {
+    document.querySelectorAll('.stat-num').forEach(el => {
+      const num = parseInt(el.textContent);
+      if (isNaN(num)) return;
+      const suffix = el.textContent.replace(/[0-9]/g, '');
+      let start = 0;
+      const duration = 1500;
+      const step = (timestamp) => {
+        if (!start) start = timestamp;
+        const progress = Math.min((timestamp - start) / duration, 1);
+        el.textContent = Math.floor((1 - Math.pow(1 - progress, 3)) * num) + suffix;
+        if (progress < 1) requestAnimationFrame(step);
+      };
+      requestAnimationFrame(step);
+    });
+  }
+  const heroObs = new IntersectionObserver((entries) => {
+    if (entries[0].isIntersecting) { animateCounters(); heroObs.disconnect(); }
+  }, { threshold: 0.5 });
+  const statsEl = document.querySelector('.hero-stats');
+  if (statsEl) heroObs.observe(statsEl);
+</script>
+</body>
+</html>

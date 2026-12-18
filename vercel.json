@@ -1,0 +1,14 @@
+{
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "rewrites": [
+    {
+      "source": "/usucapiao.php",
+      "destination": "/usucapiao"
+    },
+    {
+      "source": "/index.php",
+      "destination": "/"
+    }
+  ]
+}
